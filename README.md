@@ -68,16 +68,6 @@ Dive into research-level topics and specialized applications.
 
 ---
 
-## **Stage 6: Visibility & Portfolio**
-Showcase skills and projects publicly.
-
-- GitHub → Upload QML projects, notes, experiments.  
-- LinkedIn → Share course completions, weekly insights.  
-- Personal Website → Document journey & portfolio.  
-
-**Outcome:** Industry visibility and credibility for roles in **AI + Quantum Computing**.
-
----
 
 # ✅ Final Note
 This roadmap ensures you grow from **ML fundamentals → Quantum Computing → Quantum AI applications** in a structured manner.  
